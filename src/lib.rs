@@ -1,0 +1,26 @@
+pub mod adapt;
+pub mod adapter;
+pub mod adb;
+pub mod apps;
+pub mod auth;
+pub mod cli;
+pub mod daemon;
+pub mod doctor;
+pub mod geometry;
+pub mod gestures;
+pub mod http;
+#[cfg(feature = "ios")]
+pub mod ios;
+pub mod mcp;
+pub mod mcp_install;
+pub mod media;
+pub mod reconnect;
+pub mod scrcpy;
+pub mod serve;
+pub mod session;
+mod signal;
+pub mod skill;
+pub mod skydive;
+pub mod uiautomator;
+pub mod up;
+pub mod wireless;
