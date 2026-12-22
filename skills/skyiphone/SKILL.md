@@ -59,8 +59,18 @@ description: Control an iPhone or iOS Simulator in real time with ChatGPT Skydiv
   ```sh
   python3 scripts/ios_mcp.py
   ```
-  Tools: `ios_list_devices`, `ios_screenshot`, `ios_run_task`.
-  Env: `SKYIPHONE_BIN`, `SKYIPHONE_WDA_URL` (default `http://127.0.0.1:8100`).
+  WDA tools: `ios_list_devices`, `ios_screenshot`, `ios_run_task`.
+  Manina AirPlay + Bluetooth tools: `manina_devices`, `manina_doctor`, `manina_screenshot`, `manina_run`, `manina_skydive`.
+  Env: `SKYIPHONE_BIN`, `SKYIPHONE_WDA_URL` (default `http://127.0.0.1:8100`), `MANINA_BIN` (default `manina`).
+
+- **Manina AirPlay backend** (no Xcode / Developer Mode):
+  ```sh
+  manina login
+  manina iphone pair
+  manina skydive "Open Settings" --phone iphone
+  manina run "Open Settings and go to Wi-Fi" --phone iphone --json
+  ```
+  Install Manina separately (`curl -fsSL https://manina.ai/install.sh | sh` or `npm i -g manina`).
 
 - **Built-in MCP server** (direct device tools + session control):
   ```sh
