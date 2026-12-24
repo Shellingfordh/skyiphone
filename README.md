@@ -25,7 +25,7 @@ SkyiPhone is an iPhone-focused fork of [skyphone](https://github.com/qybaihe/sky
   - Local HTTP API: `skyiphone serve`
   - Bundled agent skill: `skyiphone skill install`
 - **Pluggable models**: Skydive session models, Manina-4B-Lite through Manina, and `--speed`, `--model`, `--reasoning` overrides.
-- **Bilingual docs** and a clean Apache-2.0 license.
+- **Bilingual docs** and a clean GPL-3.0-only license.
 
 ### Requirements
 
@@ -242,7 +242,7 @@ Bind to `127.0.0.1` unless you add your own authentication/reverse proxy.
 
 ### License
 
-SkyiPhone is licensed under the **Apache License 2.0**. It is based on [skyphone](https://github.com/qybaihe/skyphone) by qybaihe and contributors (dual-licensed MIT OR Apache-2.0 upstream); see [LICENSE](LICENSE) and [NOTICE](NOTICE) for attribution.
+SkyiPhone is licensed under the **GNU GPL v3.0**. It is based on [skyphone](https://github.com/qybaihe/skyphone) by qybaihe and contributors (dual-licensed GPL-3.0-only upstream); see [LICENSE](LICENSE) and [NOTICE](NOTICE) for attribution.
 
 ---
 
@@ -481,4 +481,4 @@ skyiphone serve --addr 127.0.0.1:8787
 
 ### 许可证
 
-SkyiPhone 采用 **Apache License 2.0** 许可证。项目基于 [skyphone](https://github.com/qybaihe/skyphone)（上游为 MIT OR Apache-2.0 双许可），归属信息见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+SkyiPhone 采用 **GNU GPL v3.0** 许可证。项目基于 [skyphone](https://github.com/qybaihe/skyphone)（上游为 GPL-3.0-only 双许可），归属信息见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
